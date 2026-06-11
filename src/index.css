@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #3F49A6;
+  --color-brand-orange: #F49127;
+  --color-surface-dark: #131314;
+  --color-surface-card: #1c1b1c;
+  --color-surface-hover: #252425;
+  --color-on-surface: #e5e2e3;
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+}
+
+@layer utilities {
+  .glow-orange {
+    filter: drop-shadow(0 0 15px rgba(244, 145, 39, 0.45));
+  }
+  .glow-blue {
+    filter: drop-shadow(0 0 15px rgba(63, 73, 166, 0.45));
+  }
+  .animate-pulse-fast {
+    animation: pulse-fast 0.66s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}
+
+@keyframes pulse-fast {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .33;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "VisionarEYE",
+  "description": "Advanced biometric safety and real-time drowsiness detection for professional drivers, optimizing fleet safety through ocular trend analytics and neuro-stimulatory frequencies.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
